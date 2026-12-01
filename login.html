@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login</title>
+
+    <link rel="stylesheet" href="Styles.css">
+  
+
+</head>
+
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-brand">
+            <div class="logo-icon">A</div>
+            <h2>T<span>Admin</span></h2>
+            <p>Modern Admin Management System</p>
+        </div>
+
+        <form id="loginForm" class="login-form">
+
+            <div class="form-group">
+                <label>Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="admin@example.com"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+            </div>
+
+            <div class="login-options">
+
+                <label>
+                    <input type="checkbox">
+                    Remember me
+                </label>
+
+                <a href="#">Forgot Password?</a>
+
+            </div>
+
+            <button class="login-btn">
+                Sign In
+            </button>
+
+            <p id="loginError" class="login-error"></p>
+
+        </form>
+
+        <div class="new-login">
+
+            <strong>New Account</strong>
+
+            <p>Email: admin@sample.com</p>
+            <p>Password: 0123456</p>
+
+        </div>
+
+    </div>
+
+    <script src="CSS/JS/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Admin Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Styles.css">
+
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="logo">
+      <div class="logo-icon">A</div>
+      <span>T<span class="logo-dot">Admin</span></span>
+    </div>
+
+    <nav class="menu">
+
+      <p class="menu-title">MAIN</p>
+
+      <a href="#" class="menu-item active" data-view="dashboard">
+        <span>📊</span>
+        <span>Dashboard</span>
+      </a>
+
+      <a href="#" class="menu-item" data-view="customers">
+        <span>👥</span>
+        <span>Customers</span>
+      </a>
+
+      <a href="#" class="menu-item" data-view="orders">
+        <span>🛒</span>
+        <span>Orders</span>
+        <span class="badge">12</span>
+      </a>
+
+      <a href="#" class="menu-item" data-view="products">
+        <span>📦</span>
+        <span>Products</span>
+      </a>
+
+      <p class="menu-title">MANAGEMENT</p>
+
+      <a href="#" class="menu-item" data-view="analytics">
+        <span>📈</span>
+        <span>Analytics</span>
+      </a>
+
+      <a href="#" class="menu-item" data-view="payments">
+        <span>💳</span>
+        <span>Payments</span>
+      </a>
+
+      <a href="#" class="menu-item" data-view="messages">
+        <span>💬</span>
+        <span>Messages</span>
+        <span class="badge">5</span>
+      </a>
+
+      <p class="menu-title">SYSTEM</p>
+
+      <a href="#" class="menu-item" data-view="settings">
+        <span>⚙️</span>
+        <span>Settings</span>
+      </a>
+
+      <a href="#" class="menu-item" data-view="help">
+        <span>❓</span>
+        <span>Help Center</span>
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="upgrade-card">
+        <div class="upgrade-icon">🚀</div>
+        <h4>Upgrade Pro</h4>
+        <p>Get more advanced features.</p>
+        <button>Upgrade Now</button>
+      </div>
+    </div>
+
+  </aside>
+
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="header">
+
+      <div class="header-left">
+
+        <button class="mobile-menu" id="mobileMenu">
+          ☰
+        </button>
+
+        <div>
+          <h1>Dashboard</h1>
+          <p>Welcome back, Admin 👋</p>
+        </div>
+
+      </div>
+
+
+      <div class="header-actions">
+
+        <!-- Search -->
+        <div class="search-box">
+          <span>🔎</span>
+          <input type="text" id="searchInput" placeholder="Search...">
+        </div>
+
+        <!-- Theme -->
+        <button class="icon-button" id="themeToggle">
+          🌙
+        </button>
+
+        <!-- Notification -->
+        <button class="icon-button notification">
+          🔔
+          <span></span>
+        </button>
+
+        <!-- Profile -->
+        <div class="profile">
+
+          <img
+            src="/assets/_DSC4575 copy.jpg"
+            alt="Admin"
+          >
+
+          <div class="profile-info">
+            <strong>Admin User</strong>
+            <small>Administrator</small>
+          </div>
+
+          <button class="profile-logout" id="logoutButton" type="button" title="Logout">↪</button>
+
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- Content -->
+    <section class="content">
+
+      <!-- Welcome -->
+      <div class="welcome-card">
+
+        <div>
+          <h2>Good morning, Admin! 👋</h2>
+          <p>Here is what's happening with your business today.</p>
+        </div>
+
+        <button class="primary-btn">
+          + Add New
+        </button>
+
+      </div>
+
+
+      <!-- Stats -->
+      <div class="stats-grid">
+
+        <div class="stat-card">
+
+          <div class="stat-top">
+            <div class="stat-icon blue">💰</div>
+            <span class="growth positive">+12.5%</span>
+          </div>
+
+          <p>Total Revenue</p>
+          <h2>$84,240</h2>
+
+          <div class="mini-progress">
+            <span style="width:75%"></span>
+          </div>
+
+          <small>Compared to last month</small>
+
+        </div>
+
+
+        <div class="stat-card">
+
+          <div class="stat-top">
+            <div class="stat-icon purple">🛒</div>
+            <span class="growth positive">+8.2%</span>
+          </div>
+
+          <p>Total Orders</p>
+          <h2>12,840</h2>
+
+          <div class="mini-progress purple-progress">
+            <span style="width:68%"></span>
+          </div>
+
+          <small>Compared to last month</small>
+
+        </div>
+
+
+        <div class="stat-card">
+
+          <div class="stat-top">
+            <div class="stat-icon green">👥</div>
+            <span class="growth positive">+15.3%</span>
+          </div>
+
+          <p>Total Customers</p>
+          <h2>8,420</h2>
+
+          <div class="mini-progress green-progress">
+            <span style="width:82%"></span>
+          </div>
+
+          <small>Compared to last month</small>
+
+        </div>
+
+
+        <div class="stat-card">
+
+          <div class="stat-top">
+            <div class="stat-icon orange">📦</div>
+            <span class="growth negative">-2.4%</span>
+          </div>
+
+          <p>Total Products</p>
+          <h2>1,240</h2>
+
+          <div class="mini-progress orange-progress">
+            <span style="width:55%"></span>
+          </div>
+
+          <small>Compared to last month</small>
+
+        </div>
+
+      </div>
+
+
+      <!-- Charts -->
+      <div class="dashboard-grid">
+
+        <!-- Revenue Chart -->
+        <div class="card revenue-card">
+
+          <div class="card-header">
+
+            <div>
+              <h3>Revenue Overview</h3>
+              <p>Monthly revenue statistics</p>
+            </div>
+
+            <select id="periodSelect">
+              <option>Last 7 Months</option>
+              <option>Last 12 Months</option>
+              <option>This Year</option>
+            </select>
+
+          </div>
+
+          <div class="chart">
+            <div class="y-axis">
+              <span>$30K</span>
+              <span>$20K</span>
+              <span>$10K</span>
+              <span>$0</span>
+            </div>
+
+            <div class="chart-area">
+
+              <div class="grid-line"></div>
+              <div class="grid-line"></div>
+              <div class="grid-line"></div>
+              <div class="grid-line"></div>
+
+              <div class="bars">
+
+                <div class="bar-container">
+                  <div class="bar" style="height:45%"></div>
+                  <span>Jun</span>
+                </div>
+
+                <div class="bar-container">
+                  <div class="bar" style="height:62%"></div>
+                  <span>Jul</span>
+                </div>
+
+                <div class="bar-container">
+                  <div class="bar" style="height:52%"></div>
+                  <span>Aug</span>
+                </div>
+
+                <div class="bar-container">
+                  <div class="bar" style="height:78%"></div>
+                  <span>Sep</span>
+                </div>
+
+                <div class="bar-container">
+                  <div class="bar" style="height:67%"></div>
+                  <span>Oct</span>
+                </div>
+
+                <div class="bar-container">
+                  <div class="bar" style="height:88%"></div>
+                  <span>Nov</span>
+                </div>
+
+                <div class="bar-container">
+                  <div class="bar active-bar" style="height:96%"></div>
+                  <span>Dec</span>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+
+        <!-- Sales -->
+        <div class="card sales-card">
+
+          <div class="card-header">
+
+            <div>
+              <h3>Sales Overview</h3>
+              <p>Sales by category</p>
+            </div>
+
+            <button class="more-btn">•••</button>
+
+          </div>
+
+          <div class="donut-wrapper">
+
+            <div class="donut">
+              <div class="donut-center">
+                <strong>$84K</strong>
+                <span>Total</span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="legend">
+
+            <div>
+              <span class="dot blue-dot"></span>
+              Electronics
+              <strong>42%</strong>
+            </div>
+
+            <div>
+              <span class="dot purple-dot"></span>
+              Fashion
+              <strong>28%</strong>
+            </div>
+
+            <div>
+              <span class="dot green-dot"></span>
+              Grocery
+              <strong>18%</strong>
+            </div>
+
+            <div>
+              <span class="dot orange-dot"></span>
+              Others
+              <strong>12%</strong>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Bottom Grid -->
+      <div class="bottom-grid">
+
+        <!-- Orders -->
+        <div class="card orders-card">
+
+          <div class="card-header">
+
+            <div>
+              <h3>Recent Orders</h3>
+              <p>Latest customer orders</p>
+            </div>
+
+            <button class="view-btn">View All</button>
+
+          </div>
+
+          <div class="table-wrapper">
+
+            <table>
+
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Product</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+
+              <tbody id="ordersTable">
+
+                <tr>
+                  <td>#ORD-1024</td>
+                  <td>
+                    <div class="customer">
+                      <img src="https://i.pravatar.cc/40?img=1">
+                      John Smith
+                    </div>
+                  </td>
+                  <td>MacBook Pro</td>
+                  <td>$2,499</td>
+                  <td><span class="status completed">Completed</span></td>
+                  <td>Dec 01, 2026</td>
+                </tr>
+
+                <tr>
+                  <td>#ORD-1023</td>
+                  <td>
+                    <div class="customer">
+                      <img src="https://i.pravatar.cc/40?img=5">
+                      Sarah Wilson
+                    </div>
+                  </td>
+                  <td>iPhone 17 Pro</td>
+                  <td>$1,299</td>
+                  <td><span class="status pending">Pending</span></td>
+                  <td>Dec 01, 2026</td>
+                </tr>
+
+                <tr>
+                  <td>#ORD-1022</td>
+                  <td>
+                    <div class="customer">
+                      <img src="https://i.pravatar.cc/40?img=8">
+                      David Lee
+                    </div>
+                  </td>
+                  <td>AirPods Pro</td>
+                  <td>$249</td>
+                  <td><span class="status completed">Completed</span></td>
+                  <td>Nov 30, 2026</td>
+                </tr>
+
+                <tr>
+                  <td>#ORD-1021</td>
+                  <td>
+                    <div class="customer">
+                      <img src="https://i.pravatar.cc/40?img=9">
+                      Emma Davis
+                    </div>
+                  </td>
+                  <td>Apple Watch</td>
+                  <td>$599</td>
+                  <td><span class="status cancelled">Cancelled</span></td>
+                  <td>Nov 30, 2026</td>
+                </tr>
+
+              </tbody>
+
+            </table>
+
+          </div>
+
+        </div>
+
+
+        <!-- Activity -->
+        <div class="card activity-card">
+
+          <div class="card-header">
+
+            <div>
+              <h3>Recent Activity</h3>
+              <p>Latest system activity</p>
+            </div>
+
+            <button class="more-btn">•••</button>
+
+          </div>
+
+          <div class="activity-list">
+
+            <div class="activity">
+
+              <div class="activity-icon blue">
+                🛒
+              </div>
+
+              <div>
+                <strong>New order received</strong>
+                <p>Order #ORD-1024</p>
+                <small>5 minutes ago</small>
+              </div>
+
+            </div>
+
+
+            <div class="activity">
+
+              <div class="activity-icon green">
+                👤
+              </div>
+
+              <div>
+                <strong>New customer registered</strong>
+                <p>Sarah Wilson joined</p>
+                <small>20 minutes ago</small>
+              </div>
+
+            </div>
+
+
+            <div class="activity">
+
+              <div class="activity-icon purple">
+                💳
+              </div>
+
+              <div>
+                <strong>Payment received</strong>
+                <p>$1,299 payment completed</p>
+                <small>1 hour ago</small>
+              </div>
+
+            </div>
+
+
+            <div class="activity">
+
+              <div class="activity-icon orange">
+                📦
+              </div>
+
+              <div>
+                <strong>Product updated</strong>
+                <p>iPhone 17 Pro stock updated</p>
+                <small>2 hours ago</small>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script src="CSS/JS/data.js"></script>
+  <script src="Javascript.js"></script>
+  <script src="CSS/JS/app.js"></script>
+
+</body>
+</html>
